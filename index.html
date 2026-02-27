@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="dashboard">
+
+    <!-- Greeting -->
+    <div class="card greeting-card">
+      <div id="greeting">Good morning, J!</div>
+      <div id="date">Loading...</div>
+      <div id="time">--:--:--</div>
+    </div>
+
+    <!-- Weather -->
+    <div class="card weather-card">
+      <div class="weather-header">
+        <div class="card-title">Weather</div>
+        <div class="zip-row">
+          <input type="text" id="zip-input" maxlength="5" placeholder="ZIP" />
+          <button id="zip-save">Go</button>
+        </div>
+      </div>
+      <div id="weather">Fetching weather...</div>
+    </div>
+
+    <!-- Quote -->
+    <div class="card quote-card">
+      <div class="card-title">Quote of the Day</div>
+      <div id="quote">Loading quote...</div>
+      <div id="quote-author"></div>
+    </div>
+
+    <!-- To-Do List -->
+    <div class="card todo-card">
+      <div class="todo-header">
+        <div class="card-title">Today's Tasks</div>
+        <button id="todo-clear">Clear Completed</button>
+      </div>
+      <div class="todo-input-row">
+        <input type="text" id="todo-input" placeholder="Add a task..." />
+        <button id="todo-add">Add</button>
+      </div>
+      <ul id="todo-list"></ul>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
